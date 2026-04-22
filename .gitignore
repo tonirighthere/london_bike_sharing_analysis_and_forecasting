@@ -1,0 +1,19 @@
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Data (Ignore large datasets to prevent GitHub limits)
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.zip
+
+# OS Files
+.DS_Store
+Thumbs.db
